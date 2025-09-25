@@ -16,3 +16,4 @@ model.tar.gz
 .DS_Store
 .vscode/
 .idea/
+sagemaker-sdk-py312.zip
