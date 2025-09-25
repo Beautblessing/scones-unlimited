@@ -22,3 +22,10 @@ captured_data/
 data_capture/
 .ipynb_checkpoints/
 __pycache__/
+cifar-100-python/
+captured_data/
+data_capture/
+.ipynb_checkpoints/
+__pycache__/
+*.zip
+sagemaker-layer.zip
