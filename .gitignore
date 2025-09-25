@@ -17,3 +17,8 @@ model.tar.gz
 .vscode/
 .idea/
 sagemaker-sdk-py312.zip
+sagemaker-sdk-py312.zip
+captured_data/
+data_capture/
+.ipynb_checkpoints/
+__pycache__/
