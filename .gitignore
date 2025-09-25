@@ -1,0 +1,18 @@
+# Python / notebooks
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+*.pyc
+*.ipynb_convert/
+
+# SageMaker / this project
+captured_data/
+data_capture/
+layer/python/             # your Lambda layer deps (large)
+model.tar.gz
+*.tar.gz
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/

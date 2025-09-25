@@ -1,0 +1,284 @@
+{
+  "s3_bucket": "sagemaker-us-east-1-879381257204",
+  "s3_key": "test/bicycle_s_000513.png"
+}
+
+
+{
+  "image_data": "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",
+  "s3_bucket": "sagemaker-us-east-1-879381257204",
+  "s3_key": "test/bicycle_s_000513.png",
+  "inferences": []
+}
+
+
+
+import json, base64, boto3
+from botocore.exceptions import ClientError
+
+ENDPOINT = "image-classification-2025-09-21-16-55-03-510"
+rt = boto3.client("sagemaker-runtime")
+
+def _extract_image_bytes(event):
+    # Support either top-level or {"body": "..."} (stringified JSON) shapes
+    payload = event.get("body", event)
+    if isinstance(payload, str):
+        try:
+            payload = json.loads(payload)
+        except json.JSONDecodeError:
+            pass
+
+    img_b64 = payload["image_data"]
+    # strip any data-URI prefix if present
+    if isinstance(img_b64, str) and img_b64.startswith("data:"):
+        img_b64 = img_b64.split(",", 1)[1]
+
+    img_bytes = base64.b64decode(img_b64, validate=True)
+    return img_bytes, payload  # return payload so we can add inferences back
+
+def lambda_handler(event, context):
+    img_bytes, body = _extract_image_bytes(event)
+
+    # Log a couple of quick sanity checks (shows in CloudWatch)
+    # PNG magic header is: 89 50 4E 47 0D 0A 1A 0A
+    print("image_bytes_len:", len(img_bytes))
+    print("image_magic_bytes:", list(img_bytes[:8]))
+
+    # Try the notebook setting first (you previously succeeded with this)
+    tried = []
+    for ctype in ("image/png", "application/x-image"):
+        try:
+            tried.append(ctype)
+            resp = rt.invoke_endpoint(
+                EndpointName=ENDPOINT,
+                ContentType=ctype,
+                Accept="application/json",
+                Body=img_bytes,
+            )
+            inferences = json.loads(resp["Body"].read())
+            body["inferences"] = inferences
+            return {"statusCode": 200, "body": json.dumps(body)}
+        except ClientError as e:
+            # If it's a 4xx from the model, try the other content type
+            code = e.response.get("ResponseMetadata", {}).get("HTTPStatusCode")
+            print(f"invoke failed with {ctype}: status={code}, err={str(e)[:200]}")
+            last_err = e
+            continue
+
+    # If we get here, both attempts failed
+    raise last_err
+
+
+
+
+
+
+
+
+
+..--------
+import os
+import json
+import base64
+import sagemaker
+from sagemaker.predictor import Predictor
+from sagemaker.serializers import IdentitySerializer
+
+# Prefer an env var so you don't have to edit code to change endpoints
+ENDPOINT = os.environ.get("SM_ENDPOINT", "image-classification-2025-09-21-16-55-03-510")
+
+def lambda_handler(event, context):
+    # Accept either raw event or API Gateway-style event
+    payload = event
+    if isinstance(event.get("body"), str):
+        try:
+            payload = json.loads(event["body"])
+        except Exception:
+            payload = event
+
+    # 1) Decode the image data (the FULL base64 string, no newlines/truncation)
+    image = base64.b64decode(payload["image_data"])
+
+    # 2) Instantiate a Predictor
+    predictor = Predictor(
+        endpoint_name=ENDPOINT,
+        sagemaker_session=sagemaker.Session()
+    )
+
+    # 3) For this model the IdentitySerializer must be "image/png"
+    predictor.serializer = IdentitySerializer("image/png")
+
+    # 4) Make a prediction
+    inferences = predictor.predict(image)  # typically returns bytes like b"[0.99, 0.01]"
+
+    # 5) Return inferences back to the Step Function
+    inf_str = inferences.decode("utf-8") if isinstance(inferences, (bytes, bytearray)) else str(inferences)
+    # Optionally parse JSON so downstream steps receive a list
+    try:
+        payload["inferences"] = json.loads(inf_str)
+    except Exception:
+        payload["inferences"] = inf_str
+
+    return {
+        "statusCode": 200,
+        "body": json.dumps(payload)
+    }
+
+
+
+
+
+{
+  "image_data": "iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAOnRFWHRTb2Z0d2FyZQBNYXRwbG90bGliIHZlcnNpb24zLjEwLjUsIGh0dHBzOi8vbWF0cGxvdGxpYi5vcmcvWftoOwAAAAlwSFlzAAAPYQAAD2EBqD+naQAACoVJREFUeJxdl9mTXdV1xn97OufO93a3elCrW+pmEAg5gCAUieMkdgyxi1A8OY9+zB+Typ+RyksqqeBK4cpkgykggBVGAXIL1Gqpp9uD7nzPPefsvVcerpyHrKf9tNda+1vr+76t/u4fPpQ0SbDWIiriFSS1NrgqAYV4gSInn5zRP7+HkgDR0Fh+nFBbIyHgrOABZQ2JdhhtKCVSAo4CU0wYTWbYSo2IwgeFRAEFdjTukztHvV5HqYgXwFbw0WIQTHbOnc8/JAy6WClYWqrwzac3+fEbP8c3qpzlBq8SPBGRQJFqTJlTKadUxn2GkxGjGJkWnrVLl0FbYtCICCKCrbQ3MVpDOn8FpzRojQ4KHwu8tjRWVhmJopiUjFXK5kt/xSiUrMxusdK8yKQQpnmGdhYTLJ16He/7fHDzLcbS4Nqf/DUXqw1yL/goaA0igvce65IaMQZQjogFARUiSEAilKpB5/INmusKgoAOZNowyLu04h7r6jZn5SLjmcNmPZzNWV5ZwScdrtz4Gb65hHEpeYhEIIjgw7wAUQZrjOCsRmsBKRGJRIEQAojgtMJ7RVlGBEEkEqzBmA6FzMhmh3i3ybS+hHM5Xtc4LQbUTUFtoUFfpZQioBUKIfpAxICaw2CVUoDw+/A+4L1HRFBEnFEoNAYIUUAULoDRKTkdjge/o15/QK7q5LKE9QbncsqYQfSoGAm/v1yBUgYRAEFrjQWIUYBIjJGyLIkxIgLWqHkhSnDWoqKgDCgCRE1hFjjLtmif7rG6uoBJSqQ4wZDQG9cpTY0ilKiYzPMriEEhEv+vYSsijxIK4kt8USASMX5IzM4IfkIsIuPhlDyM8DZhYfN7pAtblNGha08xyQLS30EPT7Fph9HxFl61yKynjAEVShQKpTUhBkRAG43SGmtQxBgJMWK8RwWN1hD6XeL+TTpyn/7JPnu3T+jNxrB2nWdf28S0IMYpwQim8wyzaGmnLfqyRWSD1E6xKidVNYKZz45SgtKCxqC1RiuF1QIEQUIgBIOKGiRSrW/gVj3leY9+HDBuLtB4/FWu/elrJBe2CGisEqKAx5PaBdYvdigHNfpTi1UJVhs8FmvhEfB4pShjwGiFwmNj4VEhoIMQJCAErGiUa2EvPU91o4XaeJJW2MauPkeiLWUMSAhEBRqLWE/hq0xHfdbqYPM+JpZkHnRsER8NuYigY8RpmTOqUuhQloTCIyFilMKZAmVyxFgm2lJUl/netZ9wefUxoEQFRRrBSsBqTVUpLIqZr5FPFVfaOa++1OLZLYvEHCMRI2AEdBS0gBYgRgygQwz44BEFibc4AWUsShscGWWpKQI00pwQIyVjijhBSUCHkmAKglGUNcUwnzL69GMq+R06rodXTSIBYiB4TwyBGCLRg4oGLQYrPiIhghIKXRCVQ4omTo/YrvVxCJPinHpnETvwROvQ0YAXrFE08hn1yT7TfEo9gcHN3/B5fMjD5VdgZsiTGSYkIIr/H94HbCg9xIh4T9RQ4EEcaRLxvofKu6RpTpop1otVzs9rNCfntPoPSHpHyHRAKhOoLVN94iUaa8tMh30OKilacshmeDWfeh5RXni09gBWxYB4IRiFEUU1yfG6yyxU2MtqNGKT9v099r/8AHPxRaZxkzJV5I0GtK5SJh0a9TaDdJGGi0w+/IhLd76j/pdjTjsa61MKFYkSIIKgKKKfs6C12BCnIB2Uc8ziARfHeyyulPjWZXoPMsxpxv43XTLbYHOjSTTP0a9VmErEmAWUDoxLaIYe6f/8J937I5bX2+iHX5ENm+jaFUx7ba41AFGBCCGEeRGlpFRsTrn/LqO99xifH1K6CZefeJJwd0DvIENdvkH1xg3Chc+pDqZMpzUcYMiBEZk7JDn9muPeCZ0/f4XRrTcxH7zDwtUNkhdqCG1GE0eoOAqVo7FYbbHaYI1ounvvku+8xcrGBnb7+8jhAbv/+msuLDSpXr3Kru+wPFvlop/STL5gMngc3++RqQGxekDn4e/4aHfM2tN/w0VaDCdn7ARFLYtc6CeM8t8h43XcyktkroG2OUbPV9GG02/pffc2TzzzHG7ph5Quxx08pFptkW0t8erPX+fsX3Z4682/pf3TDVafPKQfEr7+/Fd0Vo547HqVj7854fOPjljY+3u2vv8XuOmYL4YF5eEplXc+YvvaRZ698QKTSc7M3YB6kyAyF7zBnX/j0tI6ydIPSFQN89VNPnn/HYbjh2zGVe7d2mG7nVGfHvDLX3zLK6++wpXFS7SfrHA0SvnVP93l3oMzkkqLrPcdX+7Aj4xhS18kuf4YZfeQdFCys7PH9vaAqnvA1L6OVC+iGGC793/L9tMvM+vuk5zcRt18h4oek9QS1F6fg85dbDVleXmZemdG9+u79LJjupM7fHkwJCss2ikyGdJprnEynjGaTllZXOeTsy7bw3NaPnLW3mJyfMKFhR5v3z6D1rMoPcBq7Rmd32H3zte8VkxZmfRoX9/gaPeU2OvTOjmjrFW5slTjxR88Re+bEe+/+zW94JkVBkFQOIxWFPmAw4dTTvKEC+4ckwhFESgRdu6ccDyI/NETBdXeh/zizX/Gm4jVRNpLS+w9uM2unzAoIw9OM6KtMi2n7N3aYZjBsy8/x+x8yKc7u9wf9xhkgSAgEvGiiQaGw3OcaXK++RQvTI6I9VV+I2OshXYWOR44vj3IaatI0wrnPkP3JjnLlzZxnSXeGo7479VlPissN4ucwdYah7Ua+1H4dPeA2/sTvtjvcVp4Cm0QHcCCShKCQJCADpFkfRGrcpZ6XYwLdK40eHozZXJ+xDCrkOWWVquBIkXfOzzlrHvKtWt/wHlI6TWWENPGk1C1FpmMqFIyPH7AqDvC1Tp4sfhQECQQjUGllqjBBxiOBfQxtxYVR1XD1e1LJJ0O0l6EtMrZSBj5Ga5SIIVCvbh6XVZXLD99/WW+uLvLweGQqmjWOinHB/fonWTUXIOlehWc4/akynA8oJhMcDpFuwoBwZeeWq2GyhSvvJHSaLT57P0RCxtLSJg7reOpwWYDjOwwYY17+yl2beVnTLIv+fW/v8fV62skyynTccbR0TFHp4JyN8hiFZUu0VpYpGMU9eqAsuFRvom1FYyZC02aVnCqID/8jOd/8ofc2zsiljVsxZJWHU3nWWgM2b23S3P5Ok8/8RxW7AWq1ZeZ9dt88MuPUW7GtIRAhVr1Mom+QrA1+kXCZJCiAyhqLC62mPQNxiSIBBKXkLiE2ITu6TouNnj6hcf45MNIRRIgoNSY6eSYcXFO3UKz2cLWrEcwVC48z9LyNYqYMx5PCEEwSQVtKwhqbkYm5dzNqkVmE0E7halqBNBKMFYwHkxlnfff+4Ifv/FDHnYnHBwHZFxyedmwc9JlOKtwQS2SK4+d+YLUGqJR+JBSBotLa1AW5GWJxBLnHKX3KKVQxqK1np+VImhQSqOUoQglqbFgGtzbd/zHf73NC3/8PO2mpXu/ZPhwh/3Dr6g3n8FVVilLsKZRxZceiASJoB99HLRCO4NYRQDEaIy1KDPvOIrMsTeKiBBgbjqUoTRC0r7GrW8+5rsH/8jm+hb98zHf3f0tpTTY3v4zXLVDyCL/C84d0fPKNK2BAAAAAElFTkSuQmCC",
+  "s3_bucket": "sagemaker-us-east-1-879381257204",
+  "s3_key": "test/bicycle_s_000513.png",
+  "inferences": []
+}
+
+
+
+import json
+
+THRESHOLD = 0.93  # tweak as needed
+
+def lambda_handler(event, context):
+    # Handle either {"body": "<json>"} or a plain dict
+    payload = event
+    if isinstance(event.get("body"), str):
+        try:
+            payload = json.loads(event["body"])
+        except Exception:
+            payload = event  # fall back
+
+    # Grab the inferences (string or list) and normalize to list[float]
+    inferences = payload.get("inferences", [])
+    if isinstance(inferences, str):
+        try:
+            inferences = json.loads(inferences)
+        except Exception:
+            inferences = []
+
+    try:
+        scores = [float(x) for x in inferences]
+    except Exception:
+        scores = []
+
+    # Check if any values are above threshold
+    meets_threshold = bool(scores) and (max(scores) >= THRESHOLD)
+
+    if meets_threshold:
+        pass
+    else:
+        raise("THRESHOLD_CONFIDENCE_NOT_MET")
+
+    return {
+        'statusCode': 200,
+        'body': json.dumps(event)
+    }
+
+output
+
+{
+  "statusCode": 200,
+  "body": "{\"body\": \"{\\\"s3_bucket\\\":\\\"sagemaker-us-east-1-879381257204\\\",\\\"s3_key\\\":\\\"test/bicycle_s_000513.png\\\",\\\"inferences\\\":[0.97,0.03]}\"}"
+}
+
+
+
+import json
+
+THRESHOLD = 0.93  # tweak as needed
+
+def lambda_handler(event, context):
+   # Accept either {"inferences": [...]} or {"body": "...json..."}
+    payload = json.loads(event["body"]) if isinstance(event.get("body"), str) else event
+
+    inferences = payload["inferences"]           # e.g. [0.97, 0.03]
+    meets_threshold = max(inferences) >= THRESHOLD
+
+    if meets_threshold:
+        pass
+    else:
+        raise("THRESHOLD_CONFIDENCE_NOT_MET")
+
+    return {
+        'statusCode': 200,
+        'body': json.dumps(event)
+    }
+
+
+Status: Succeeded
+Test Event Name: filterLowConfidenceInf
+
+Response:
+{
+  "statusCode": 200,
+  "body": "{\"body\": \"{\\\"s3_bucket\\\":\\\"sagemaker-us-east-1-879381257204\\\",\\\"s3_key\\\":\\\"test/bicycle_s_000513.png\\\",\\\"inferences\\\":[0.97,0.03]}\"}"
+}
+
+Function Logs:
+START RequestId: 23a1e858-fcaf-467c-9a62-5e361c1e3b85 Version: $LATEST
+END RequestId: 23a1e858-fcaf-467c-9a62-5e361c1e3b85
+REPORT RequestId: 23a1e858-fcaf-467c-9a62-5e361c1e3b85	Duration: 1.61 ms	Billed Duration: 2 ms	Memory Size: 128 MB	Max Memory Used: 36 MB
+
+Request ID: 23a1e858-fcaf-467c-9a62-5e361c1e3b85
+
+
+
+
+import json
+
+THRESHOLD = 0.93  # tweak as needed
+
+def lambda_handler(event, context):
+    # Grab the inferences from the event
+    inferences = event.get("inferences")
+
+    # If the pipeline passed inferences as a JSON string, parse it
+    if isinstance(inferences, str):
+        try:
+            inferences = json.loads(inferences)
+        except Exception:
+            pass  # leave as-is; will fail validation below if not a list
+
+    # Basic validation
+    if not isinstance(inferences, list) or not inferences:
+        raise Exception("INFERENCES_MISSING_OR_INVALID")
+
+    # Check if any values in our inferences are above THRESHOLD
+    meets_threshold = max(inferences) >= THRESHOLD
+    
+    # If our threshold is met, pass our data back out of the
+    # Step Function, else, end the Step Function with an error
+    if meets_threshold:
+        pass
+    else:
+        raise("THRESHOLD_CONFIDENCE_NOT_MET")
+
+    return {
+        'statusCode': 200,
+        'body': json.dumps(event)
+    }
+
+
+
+Status: Succeeded
+Test Event Name: filterLowConfidenceInf
+
+Response:
+{
+  "statusCode": 200,
+  "body": "{\"s3_bucket\": \"sagemaker-us-east-1-879381257204\", \"s3_key\": \"test/bicycle_s_000513.png\", \"inferences\": [0.97, 0.03]}"
+}
+
+Function Logs:
+START RequestId: fdd981d8-b3cb-415a-914a-744e4136360c Version: $LATEST
+END RequestId: fdd981d8-b3cb-415a-914a-744e4136360c
+REPORT RequestId: fdd981d8-b3cb-415a-914a-744e4136360c	Duration: 1.93 ms	Billed Duration: 86 ms	Memory Size: 128 MB	Max Memory Used: 36 MB	Init Duration: 83.63 ms
+
+Request ID: fdd981d8-b3cb-415a-914a-744e4136360c
+
+
+
+
+
